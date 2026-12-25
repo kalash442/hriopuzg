@@ -1,0 +1,10 @@
+name: WardenSword
+version: 1.0.0
+main: ru.wardensword.WardenSword
+api-version: '1.21'
+commands:
+  wardensword:
+    description: Выдать меч Вардена
+    usage: /wardensword give [игрок]
+permissions:
+  wardensword.give: { default: op }

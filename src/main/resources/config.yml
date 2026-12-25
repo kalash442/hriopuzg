@@ -1,0 +1,8 @@
+sonic:
+  damage: 14.0          # 2 = одно сердце
+  range: 20
+  cooldown-seconds: 8
+chain:
+  damage: 4.0
+  range: 18
+  cooldown-seconds: 12
